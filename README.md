@@ -22,11 +22,12 @@ You can also open the folder in PyCharm and run `main.py`.
 
 Orders and menu changes are not saved. They reset when the program closes.
 
-## Demo barista PINs
+## Demo PINs
 
-- Nicholas: 6889
-- Ryatt: 2143
-- Ryley: 9187
+- Barista, Nicholas: 6889
+- Barista, Ryatt: 2143
+- Barista, Ryley: 9187
+- Manager, Brittany: 1217
 
 ## Out of scope
 

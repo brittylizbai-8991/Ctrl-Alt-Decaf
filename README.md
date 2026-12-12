@@ -34,5 +34,5 @@ Delivery, loyalty/rewards, online payments, and supplier ordering are not part o
 
 ## Documents
 
-- Test plan: `CtrlAltDecaf_Test_Plan_and_Run_Sheet.pdf`
-- Prototype plan: `docs/prototype_plan.md`
+- Test plan: [CtrlAltDecaf_Test_Plan_and_Run_Sheet.pdf](CtrlAltDecaf_Test_Plan_and_Run_Sheet.pdf) (5 test cases)
+- Prototype plan: [docs/prototype_plan.md](docs/prototype_plan.md)
